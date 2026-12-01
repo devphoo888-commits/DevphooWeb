@@ -1,0 +1,148 @@
+
+
+Tech event · HTML
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tech Day 2026 – งานเทคโนโลยีแห่งปี</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3fb;--grid:#d3ddef;--surface:#ffffff;--text:#10224a;--muted:#546487;--accent:#ff5a36;--accent-ink:#ffffff;--blue:#2447d6;--line:#c5d2ea;--ok:#12a37f;
+color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1530;--grid:#18264b;--surface:#14214a;--text:#eaf0ff;--muted:#9db0d8;--accent:#ff7a59;--accent-ink:#1a0b06;--blue:#7f9dff;--line:#2a3b6b;--ok:#3ddcb0}}
+:root[data-theme="dark"]{--bg:#0c1530;--grid:#18264b;--surface:#14214a;--text:#eaf0ff;--muted:#9db0d8;--accent:#ff7a59;--accent-ink:#1a0b06;--blue:#7f9dff;--line:#2a3b6b;--ok:#3ddcb0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:'Sarabun',system-ui,sans-serif;font-size:1.05rem;line-height:1.75;
+background-color:var(--bg);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+background-size:36px 36px}
+h1,h2,h3{font-family:'Prompt',system-ui,sans-serif;line-height:1.25;margin:0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:'Prompt',sans-serif;font-weight:800;font-size:1.2rem}
+.logo i{display:inline-block;width:14px;height:14px;background:var(--accent);border-radius:50%;margin-right:8px;vertical-align:-1px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center;padding:36px 0 56px}
+.hero h1{font-size:clamp(2.3rem,6.5vw,4.2rem);font-weight:800;letter-spacing:-.01em}
+.hero h1 span{display:block;color:var(--blue)}
+.hero p{color:var(--muted);max-width:46ch;margin:18px 0 28px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:inherit;font-family:'Prompt',sans-serif;font-weight:700;font-size:1rem;padding:13px 26px;border-radius:999px;border:2px solid var(--text);color:var(--text);background:transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s,color .15s}
+.btn:hover{background:var(--text);color:var(--bg);transform:translateY(-2px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 0 -2px var(--text)}
+.btn:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.ticket{background:var(--surface);border:2px solid var(--text);border-radius:22px;padding:26px;position:relative;box-shadow:8px 8px 0 var(--text)}
+.ticket .day{font-family:'Prompt',sans-serif;font-weight:800;font-size:5rem;line-height:1;color:var(--accent)}
+.ticket .month{font-family:'Prompt',sans-serif;font-weight:700;font-size:1.3rem}
+.ticket .meta{color:var(--muted);margin:6px 0 18px}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;border-top:2px dashed var(--line);padding-top:16px;text-align:center}
+.count b{display:block;font-family:'Prompt',sans-serif;font-size:1.6rem;font-weight:700}
+.count small{color:var(--muted);font-size:.85rem}
+section{padding:48px 0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:800;margin-bottom:26px}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.topic{padding:20px;border:2px solid var(--line);border-radius:16px;background:var(--surface)}
+.topic:nth-child(1){border-radius:28px 8px 8px 8px}
+.topic:nth-child(2){border-radius:8px 28px 8px 8px}
+.topic:nth-child(3){border-radius:8px 8px 28px 8px}
+.topic h3{font-size:1.15rem;margin-bottom:6px}
+.topic p{margin:0;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:3px solid var(--text)}
+.timeline li{position:relative;padding:0 0 28px 28px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-27px;top:6px;width:18px;height:18px;border-radius:50%;background:var(--bg);border:3px solid var(--text)}
+.timeline li.open::before{background:var(--ok);border-color:var(--ok);animation:pulse 2s infinite}
+.timeline li.main::before{background:var(--accent);border-color:var(--accent)}
+.timeline .date{font-family:'Prompt',sans-serif;font-weight:700;color:var(--blue)}
+.timeline .tag{display:inline-block;margin-left:8px;font-size:.8rem;padding:1px 10px;border-radius:999px;background:var(--ok);color:var(--accent-ink)}
+.timeline p{margin:2px 0 0;color:var(--muted)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}100%{box-shadow:0 0 0 14px transparent}}
+.cta{background:var(--surface);border:2px solid var(--text);border-radius:24px;padding:36px;text-align:center}
+.cta p{color:var(--muted);margin:0 auto 22px;max-width:50ch}
+.cta .buttons{justify-content:center}
+footer{padding:28px 0 40px;color:var(--muted);font-size:.95rem;border-top:2px solid var(--line)}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.topics{grid-template-columns:1fr}.ticket{box-shadow:5px 5px 0 var(--text)}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.timeline li.open::before{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><div class="logo"><i></i>Tech Day</div></nav>
+ 
+  <header class="hero">
+    <div>
+      <h1>Tech Day 2026<span>งานเทคโนโลยีแห่งปี</span></h1>
+      <p>หนึ่งวันเต็มกับ AI หุ่นยนต์ และนวัตกรรมใหม่ พร้อมเวิร์กช็อปลงมือจริงและเวทีเสวนาจากผู้เชี่ยวชาญ</p>
+      <div class="buttons">
+        <a class="btn primary" href="#register">ลงทะเบียน</a>
+        <a class="btn" href="#schedule">ดูกำหนดการ</a>
+        <a class="btn" href="#contact">ติดต่อเรา</a>
+      </div>
+    </div>
+    <aside class="ticket" aria-label="วันจัดงาน">
+      <div class="day">15</div>
+      <div class="month">พฤศจิกายน 2569</div>
+      <div class="meta">เริ่ม 09:00 น. ที่ศูนย์ประชุมแห่งชาติ</div>
+      <div class="count" id="count" aria-live="off">
+        <div><b id="d">--</b><small>วัน</small></div>
+        <div><b id="h">--</b><small>ชั่วโมง</small></div>
+        <div><b id="m">--</b><small>นาที</small></div>
+        <div><b id="s">--</b><small>วินาที</small></div>
+      </div>
+    </aside>
+  </header>
+ 
+  <section>
+    <h2>ไฮไลต์ของงาน</h2>
+    <div class="topics">
+      <div class="topic"><h3>เวทีเสวนา AI</h3><p>ฟังผู้เชี่ยวชาญแลกเปลี่ยนทิศทางของ AI ในธุรกิจและชีวิตประจำวัน</p></div>
+      <div class="topic"><h3>เวิร์กช็อปลงมือจริง</h3><p>เรียนรู้และทดลองสร้างโปรเจกต์ด้วยเครื่องมือยอดนิยม</p></div>
+      <div class="topic"><h3>นิทรรศการนวัตกรรม</h3><p>ชมและสัมผัสผลงานหุ่นยนต์และอุปกรณ์ล้ำสมัยจากหลายทีม</p></div>
+    </div>
+  </section>
+ 
+  <section id="schedule">
+    <h2>กำหนดการ</h2>
+    <ul class="timeline">
+      <li class="open"><span class="date">1 พ.ย. 2569</span><span class="tag">เปิดอยู่</span><p>เปิดลงทะเบียนล่วงหน้า</p></li>
+      <li><span class="date">10 พ.ย. 2569</span><p>ปิดรับลงทะเบียนเวิร์กช็อป</p></li>
+      <li class="main"><span class="date">15 พ.ย. 2569</span><p>วันงานหลัก: เสวนา นิทรรศการ และเวิร์กช็อป</p></li>
+    </ul>
+  </section>
+ 
+  <section id="register">
+    <div class="cta">
+      <h2>จองที่นั่งของคุณวันนี้</h2>
+      <p>ที่นั่งมีจำนวนจำกัด ลงทะเบียนล่วงหน้าเพื่อรับสิทธิ์เข้าร่วมเวิร์กช็อป</p>
+      <div class="buttons"><a class="btn primary" href="#register">ลงทะเบียน</a></div>
+    </div>
+  </section>
+ 
+  <section id="contact">
+    <h2>ติดต่อเรา</h2>
+    <p>อีเมล info@example.com หรือโทร 02-000-0000 ทุกวันทำการ 09:00–17:00 น.</p>
+  </section>
+ 
+  <footer>© 2026 Tech Day สงวนลิขสิทธิ์</footer>
+</div>
+<script>
+(function(){
+  var target=new Date('2026-11-15T09:00:00+07:00').getTime();
+  var el={d:document.getElementById('d'),h:document.getElementById('h'),m:document.getElementById('m'),s:document.getElementById('s')};
+  function pad(n){return String(n).padStart(2,'0')}
+  function tick(){
+    var t=Math.max(0,target-Date.now());
+    el.d.textContent=Math.floor(t/864e5);
+    el.h.textContent=pad(Math.floor(t%864e5/36e5));
+    el.m.textContent=pad(Math.floor(t%36e5/6e4));
+    el.s.textContent=pad(Math.floor(t%6e4/1e3));
+  }
+  tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
+ 

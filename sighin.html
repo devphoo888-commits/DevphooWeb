@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ลงทะเบียน Tech Day 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@500;700;800&family=Sarabun:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3fb;--grid:#d3ddef;--surface:#ffffff;--text:#10224a;--muted:#546487;--accent:#ff5a36;--accent-ink:#ffffff;--blue:#2447d6;--line:#c5d2ea;--ok:#12a37f;--err:#c62828;
+color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1530;--grid:#18264b;--surface:#14214a;--text:#eaf0ff;--muted:#9db0d8;--accent:#ff7a59;--accent-ink:#1a0b06;--blue:#7f9dff;--line:#2a3b6b;--ok:#3ddcb0;--err:#ff8a80}}
+:root[data-theme="dark"]{--bg:#0c1530;--grid:#18264b;--surface:#14214a;--text:#eaf0ff;--muted:#9db0d8;--accent:#ff7a59;--accent-ink:#1a0b06;--blue:#7f9dff;--line:#2a3b6b;--ok:#3ddcb0;--err:#ff8a80}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;color:var(--text);font-family:'Sarabun',system-ui,sans-serif;font-size:1.05rem;line-height:1.7;background-color:var(--bg);
+background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:36px 36px}
+h1,h2,h3{font-family:'Prompt',system-ui,sans-serif;line-height:1.25;margin:0}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px 48px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+.logo{font-family:'Prompt',sans-serif;font-weight:800;font-size:1.2rem}
+.logo i{display:inline-block;width:14px;height:14px;background:var(--accent);border-radius:50%;margin-right:8px;vertical-align:-1px}
+.back{color:var(--text);font-weight:500}
+.layout{display:grid;grid-template-columns:1fr 280px;gap:28px;align-items:start}
+.card{background:var(--surface);border:2px solid var(--text);border-radius:22px;padding:28px;box-shadow:8px 8px 0 var(--text)}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);font-weight:800;margin-bottom:6px}
+.sub{color:var(--muted);margin:0 0 24px}
+.field{margin-bottom:18px}
+label,legend{display:block;font-family:'Prompt',sans-serif;font-weight:700;font-size:.95rem;margin-bottom:6px;padding:0}
+input[type=text],input[type=email],input[type=tel],select{width:100%;font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text)}
+input:focus-visible,select:focus-visible,.btn:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-color:var(--blue)}
+.field.bad input,.field.bad select{border-color:var(--err)}
+.msg{color:var(--err);font-size:.9rem;margin:4px 0 0;min-height:0}
+fieldset{border:0;padding:0;margin:0 0 18px}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:2px solid var(--line);border-radius:12px;margin-bottom:8px;cursor:pointer}
+.opt input{margin-top:6px;accent-color:var(--accent);width:18px;height:18px}
+.opt small{display:block;color:var(--muted)}
+.opt:has(input:checked){border-color:var(--accent)}
+.btn{font:inherit;font-family:'Prompt',sans-serif;font-weight:700;font-size:1.05rem;width:100%;padding:14px 26px;border-radius:999px;border:2px solid var(--accent);background:var(--accent);color:var(--accent-ink);cursor:pointer}
+.btn:hover{box-shadow:0 8px 0 -2px var(--text)}
+aside .card{box-shadow:5px 5px 0 var(--text)}
+aside .day{font-family:'Prompt',sans-serif;font-weight:800;font-size:3.6rem;line-height:1;color:var(--accent)}
+aside p{margin:6px 0;color:var(--muted)}
+.steps{list-style:none;padding:0 0 0 14px;margin:14px 0 0;border-left:3px solid var(--text)}
+.steps li{position:relative;padding:0 0 12px 20px;font-size:.95rem}
+.steps li::before{content:"";position:absolute;left:-23px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--text)}
+.steps li.on::before{background:var(--ok);border-color:var(--ok)}
+.done{display:none;text-align:center}
+.done .code{display:inline-block;font-family:'Prompt',sans-serif;font-weight:800;font-size:1.8rem;letter-spacing:.06em;border:2px dashed var(--text);border-radius:14px;padding:8px 22px;margin:14px 0}
+.done .tick{width:64px;height:64px;border-radius:50%;background:var(--ok);color:var(--accent-ink);font-size:2rem;display:grid;place-items:center;margin:0 auto 14px}
+.show-done .done{display:block}.show-done .formbox{display:none}
+@media (max-width:760px){.layout{grid-template-columns:1fr}.card{box-shadow:5px 5px 0 var(--text);padding:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><div class="logo"><i></i>Tech Day</div><a class="back" href="#" onclick="history.back();return false">กลับหน้าหลัก</a></nav>
+
+  <div class="layout">
+    <main class="card" id="card">
+      <div class="formbox">
+        <h1>ลงทะเบียนเข้าร่วมงาน</h1>
+        <p class="sub">กรอกข้อมูลให้ครบ เราจะแสดงรหัสลงทะเบียนให้ทันทีหลังกดยืนยัน</p>
+        <form id="f" novalidate>
+          <div class="field" id="g-name"><label for="name">ชื่อ-นามสกุล</label><input type="text" id="name" autocomplete="name" placeholder="เช่น สมชาย ใจดี"><p class="msg"></p></div>
+          <div class="field" id="g-email"><label for="email">อีเมล</label><input type="email" id="email" autocomplete="email" placeholder="name@example.com"><p class="msg"></p></div>
+          <div class="field" id="g-tel"><label for="tel">เบอร์โทรศัพท์</label><input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="0812345678"><p class="msg"></p></div>
+          <div class="field" id="g-type"><label for="type">ประเภทผู้เข้าร่วม</label>
+            <select id="type"><option value="">เลือกประเภท</option><option>นักเรียน/นักศึกษา</option><option>บุคคลทั่วไป</option><option>นักพัฒนา/วิศวกร</option><option>ผู้ประกอบการ</option></select><p class="msg"></p></div>
+          <fieldset><legend>เวิร์กช็อปที่สนใจ (เลือกได้หลายรายการ)</legend>
+            <label class="opt"><input type="checkbox" name="ws" value="AI"><span>เริ่มต้นสร้างแอปด้วย AI<small>ช่วงเช้า 10:00–12:00 น.</small></span></label>
+            <label class="opt"><input type="checkbox" name="ws" value="Robot"><span>ประกอบและโปรแกรมหุ่นยนต์<small>ช่วงบ่าย 13:00–15:00 น.</small></span></label>
+            <label class="opt"><input type="checkbox" name="ws" value="Data"><span>วิเคราะห์ข้อมูลเบื้องต้น<small>ช่วงบ่าย 15:30–17:00 น.</small></span></label>
+          </fieldset>
+          <div class="field" id="g-ok"><label class="opt" style="margin:0"><input type="checkbox" id="ok"><span>ฉันยินยอมให้เก็บข้อมูลเพื่อใช้ติดต่อเกี่ยวกับงานนี้</span></label><p class="msg"></p></div>
+          <button class="btn" type="submit">ยืนยันการลงทะเบียน</button>
+        </form>
+      </div>
+      <div class="done" role="status">
+        <div class="tick">✓</div>
+        <h1>ลงทะเบียนสำเร็จ</h1>
+        <p class="sub" id="hello"></p>
+        <div class="code" id="code"></div>
+        <p class="sub">แสดงรหัสนี้ที่จุดลงทะเบียนในวันงาน</p>
+      </div>
+    </main>
+
+    <aside>
+      <div class="card">
+        <div class="day">15</div>
+        <h3>พฤศจิกายน 2569</h3>
+        <p>เริ่ม 09:00 น. ศูนย์ประชุมแห่งชาติ</p>
+        <ul class="steps">
+          <li class="on" id="s1">กรอกข้อมูล</li>
+          <li id="s2">รับรหัสลงทะเบียน</li>
+          <li id="s3">แสดงรหัสในวันงาน</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>
+<script>
+(function(){
+  var f=document.getElementById('f');
+  function $(id){return document.getElementById(id)}
+  function setErr(g,t){var el=$(g);el.classList.toggle('bad',!!t);el.querySelector('.msg').textContent=t||''}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=$('name').value.trim(),m=$('email').value.trim(),t=$('tel').value.replace(/[\s-]/g,'');
+    var bad=false;
+    function chk(c,g,msg){setErr(g,c?msg:'');if(c)bad=true}
+    chk(n.length<2,'g-name','กรุณากรอกชื่อ-นามสกุล');
+    chk(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m),'g-email','รูปแบบอีเมลไม่ถูกต้อง');
+    chk(!/^0\d{8,9}$/.test(t),'g-tel','กรอกเบอร์โทร 9–10 หลักที่ขึ้นต้นด้วย 0');
+    chk(!$('type').value,'g-type','กรุณาเลือกประเภทผู้เข้าร่วม');
+    chk(!$('ok').checked,'g-ok','กรุณายินยอมก่อนยืนยัน');
+    if(bad){var first=document.querySelector('.field.bad input,.field.bad select');if(first)first.focus();return}
+    var code='TD26-'+Math.random().toString(36).slice(2,7).toUpperCase();
+    $('hello').textContent='ขอบคุณ '+n+' เราจะส่งรายละเอียดไปที่ '+m;
+    $('code').textContent=code;
+    $('s2').classList.add('on');$('s3').classList.add('on');
+    $('card').classList.add('show-done');
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
